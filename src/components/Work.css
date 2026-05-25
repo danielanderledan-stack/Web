@@ -1,0 +1,101 @@
+.work {
+  padding: 56px 0;
+  background: linear-gradient(180deg, #fff 0%, var(--off-white) 100%);
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.work-tile {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.work-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.tone-a {
+  background: linear-gradient(150deg, #0e3d59, #02273a);
+}
+.tone-b {
+  background: linear-gradient(150deg, #219ebc, #126782);
+}
+.tone-c {
+  background: linear-gradient(150deg, #fb8500, #c75e00);
+}
+.tone-d {
+  background: linear-gradient(150deg, #0a3f5c, #021f2e);
+}
+.tone-e {
+  background: linear-gradient(150deg, #ffb703, #e07700);
+}
+.tone-f {
+  background: linear-gradient(150deg, #2a7d9b, #023047);
+}
+
+.work-tile-ph {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  border: 1px dashed rgba(255, 255, 255, 0.32);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.work-tile figcaption {
+  position: relative;
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.45), transparent);
+}
+
+.work-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.work-tile figcaption strong {
+  display: block;
+  font-family: "Archivo", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+@media (min-width: 620px) {
+  .work-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 940px) {
+  .work {
+    padding: 80px 0;
+  }
+  .work-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
